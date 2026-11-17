@@ -17,18 +17,28 @@ experience:
     date: October 2025 - Present
     description: Technology Innovation Institute
     highlights:
-      - Lead the integration of the team's first module into the department-wide UxV mission controller by managing seven engineers and researchers under Agile principles.
+      - Architect embedded software and software safety for flight controller firmware and real-time sensor I/O peripherals on NXP i.MX RT1180 and i.MX 93 platforms.
+      - Develop custom plugin features for a client-requested QGroundControl fork using Qt and an in-house command-and-control (C2) platform using TypeScript.
+      - Develop a Rust-based secure MAVLink gateway connecting multiple aircraft to ground control stations, using authenticated and encrypted Noise sessions over UDP, operator-pinned attestations, and replay protection.
+      - Lead seven engineers and researchers using Agile principles.
       - Coordinate with ML researchers to design UAV data collection experiments for system-monitoring and predictive behavioral analysis models.
       - Oversee in-house test flights and coordinate with sub-contractors to gather over twenty hours of varied flight data.
       - Manage collaborative projects with university partners to ensure alignment with internal roadmap requirements.
-      - Integrate novel robotics platform (quadrupeds, UGVs, etc.) into in-house mission management stack.
     skills:
+      - Embedded Software Architecture
+      - Software Safety
+      - Rust
+      - MAVLink
       - Agile Software Development
       - Project Lead
       - Technical Writing
     hardware:
-      - Unitree Go2 Quadruped
+      - NXP i.MX RT1180
+      - NXP i.MX 93
     software:
+      - Qt
+      - TypeScript
+      - QGroundControl
       - JIRA
   - title: Senior System Integration Engineer
     location: Abu Dhabi, U.A.E.
@@ -39,6 +49,7 @@ experience:
       - Ensured software robustness with blackbox systems and established a CI/CD pipeline with custom runners and multi-architecture builds.
       - Served as the primary contact for team-wide integration projects leveraging NixOS and Docker for the mission controller stack.
       - Delivered comprehensive documentation and performed integration testing to validate system stability.
+      - Integrated the Unitree Go2 quadruped into the in-house mission management stack.
     skills:
       - C++
       - Go
@@ -52,6 +63,7 @@ experience:
     hardware:
       - Quadrotors (Holybro x500, T-Motor M690B)
       - Agile Scout Mini
+      - Unitree Go2 Quadruped
       - Pixhawk Flight Controller
       - NVIDIA Jetson Orin NX
     software:
