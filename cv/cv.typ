@@ -11,11 +11,11 @@
 #let inline(s) = md(s)
 
 // Selection = the recipe for one Tailored CV (see GLOSSARY.md).
-// No selection = every Project in full: the Public CV.
+// No selection = every Project in full, minus the `cv: false` ones: the Public CV.
 // parts: compact (one line, grouped after the full entries), tags, highlights. Role, dates and summary always show.
 #let picks = {
   let s = opt("selection")
-  if s == none { projects.map(p => (slug: p.slug, parts: ("tags", "highlights"))) }
+  if s == none { projects.filter(p => p.at("cv", default: true)).map(p => (slug: p.slug, parts: ("tags", "highlights"))) }
   else { json(bytes(s)) }
 }
 #let chosen = picks.map(s => (p: projects.find(p => p.slug == s.slug), parts: s.parts)).filter(x => x.p != none)
@@ -75,7 +75,7 @@
 
 #let section(title, key) = if key in cv [
   = #title
-  #for e in cv.at(key) { entry(e) }
+  #for e in cv.at(key).filter(e => e.at("cv", default: true)) { entry(e) }
 ]
 
 #section("Experience", "experience")

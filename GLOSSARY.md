@@ -21,7 +21,7 @@ The web view of a Project: image, name, short description, link.
 _Avoid_: tile, thumbnail
 
 **Public CV**:
-The CV published on the site, with no phone or address. Shows every Project.
+The CV PDF published on the site, with no phone or address. Shows every Project and Experience entry except those marked `cv: false`.
 _Avoid_: resume
 
 **Tailored CV**:

@@ -3,6 +3,7 @@
 # Cards keep this file's order; the CV sorts newest first by `start`.
 # image: a file in assets/projects/ (~480x270). Optional: without one the card shows text only.
 # tags and highlights show on the CV only; highlights are extra bullets after the summary.
+# cv: false keeps a Project on the site and in the picker but out of the Public CV PDF.
 - slug: oxmpl
   name: oxmpl
   title: OxMPL - Oxidised Motion-Planning Library
@@ -29,6 +30,7 @@
   link: https://github.com/juniorsundar/ur5_gripper_control
   start: "2022-10"
   image: ur5_gripper_control.gif
+  cv: false
   tags: [ROS 1, MoveIt, Octomap, Python]
 - slug: move_bot_sim
   name: move_bot_sim
@@ -37,6 +39,7 @@
   link: https://github.com/juniorsundar/move_bot_sim
   start: "2023-10"
   image: move_bot_sim.gif
+  cv: false
   tags: [ROS 1, MoveIt, Gazebo]
 - slug: refer.nvim
   name: refer.nvim
@@ -46,6 +49,7 @@
   start: "2026-02"
   image: refer.nvim.gif
   featured: true
+  cv: false
   tags: [Lua, Neovim]
 - slug: cling.nvim
   name: cling.nvim
@@ -55,6 +59,7 @@
   start: "2026-01"
   image: cling.nvim.webp
   featured: true
+  cv: false
   tags: [Lua, Neovim]
 - slug: neorg-extras
   name: neorg-extras
@@ -65,4 +70,5 @@
   start: "2024-08"
   end: "2025-03"
   image: neorg-extras.webp
+  cv: false
   tags: [Lua, Neovim]

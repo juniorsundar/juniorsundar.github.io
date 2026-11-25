@@ -17,9 +17,9 @@ cvq() { # $1 = expression, $2 = optional --input value (e.g. selection=…)
 sel() { printf 'selection=%s' "$1"; }
 
 echo "== CV document"
-# Every Project, newest first (source order is curated, the CV sorts).
+# Every Project shown on the Public CV, newest first (source order is curated, the CV sorts).
 check "public CV has every Project, newest first" \
-  '["refer.nvim","cling.nvim","neorg-extras","oxmpl","px4-log-tool","move_bot_sim","ur5_gripper_control"]' \
+  '["oxmpl","px4-log-tool"]' \
   "$(cvq 'query(<chosen>).first().value')"
 
 check "empty selection has no Projects" '[]' "$(cvq 'query(<chosen>).first().value' "$(sel '[]')")"

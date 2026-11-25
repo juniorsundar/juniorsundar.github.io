@@ -11,6 +11,7 @@ summary:
   - Highly adaptive to organisation specific processes with a proven track record in leading continuous integration and deployment projects to consistently achieve deliverable requirements and deadlines.
   - Highly result-oriented and effective interface management skills, with an enthusiastic learner’s mindset.
   - Seeking challenging opportunities in the field of mechatronics and automation across diverse industry domains.
+# cv: false on an entry keeps it on the site's About page but out of the CV PDF.
 experience:
   - title: Lead Engineer
     location: Abu Dhabi, U.A.E.
@@ -20,15 +21,15 @@ experience:
       - Architect embedded software and software safety for flight controller firmware and real-time sensor I/O peripherals on NXP i.MX RT1180 and i.MX 93 platforms.
       - Develop custom plugin features for a client-requested QGroundControl fork using Qt and an in-house command-and-control (C2) platform using TypeScript.
       - Develop a Rust-based secure MAVLink gateway connecting multiple aircraft to ground control stations, using authenticated and encrypted Noise sessions over UDP, operator-pinned attestations, and replay protection.
+      - Implemented an agentic pipeline for secure software development covering requirement gathering, specification, implementation, verification and deployment.
       - Lead seven engineers and researchers using Agile principles.
-      - Coordinate with ML researchers to design UAV data collection experiments for system-monitoring and predictive behavioral analysis models.
-      - Oversee in-house test flights and coordinate with sub-contractors to gather over twenty hours of varied flight data.
-      - Manage collaborative projects with university partners to ensure alignment with internal roadmap requirements.
     skills:
       - Embedded Software Architecture
       - Software Safety
       - Rust
       - MAVLink
+      - Coding Agents
+      - AI Harnesses
       - Agile Software Development
       - Project Lead
       - Technical Writing
@@ -49,6 +50,7 @@ experience:
       - Ensured software robustness with blackbox systems and established a CI/CD pipeline with custom runners and multi-architecture builds.
       - Served as the primary contact for team-wide integration projects leveraging NixOS and Docker for the mission controller stack.
       - Delivered comprehensive documentation and performed integration testing to validate system stability.
+      - Ran UAV data-collection campaigns with ML researchers, sub-contractors and university partners, gathering 20+ hours of test flights for system-monitoring and predictive-behaviour models aligned with the internal roadmap.
       - Integrated the Unitree Go2 quadruped into the in-house mission management stack.
     skills:
       - C++
@@ -133,6 +135,7 @@ experience:
     location: Sharjah, U.A.E.
     date: August 2021 - April 2023
     description: Maria Medical Technology
+    cv: false
     highlights:
       - Applied robotics solutions to automate laser aesthetic devices with UR and Omron TM robot platforms.
       - Conceptualised medical device automation solutions on ROS framework, including computer-vision and perception systems, path-planning, and machine learning principles.
